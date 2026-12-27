@@ -1,1 +1,142 @@
-# South-Park-Rally-Bigger-Longer-Faster
+# South Park Rally: Bigger, Longer & Faster
+
+*South Park Rally* for the **PS Vita** and for **Windows**, at 60 frames per second, with online races between the two. It is a new engine that plays the data of your own Dreamcast disc.
+
+<p align="center"><img src="screenshots/title.png" width="720" alt="The title picture"></p>
+
+> [!IMPORTANT]
+> **There are no game files here.** You need your own copy of the game: *South Park Rally* for the Dreamcast, American version. The setup makes everything from it, on your own PC. Nothing is uploaded.
+>
+> This repository holds the downloads, this guide and the issues page.
+
+**[Download the latest release](https://github.com/CydVilla/South-Park-Rally-Bigger-Longer-Faster/releases/latest)**
+
+<p align="center">
+<img src="screenshots/coaster.png" width="270" alt="A race on the roller coaster"> <img src="screenshots/volcano.png" width="270" alt="A race at the volcano"> <img src="screenshots/forest.png" width="270" alt="A race in the forest">
+<img src="screenshots/drivers.png" width="270" alt="Choosing a driver"> <img src="screenshots/split-screen.png" width="270" alt="Four people on one screen"> <img src="screenshots/start.png" width="270" alt="Before the start">
+</p>
+
+All pictures are from a real PS Vita.
+
+## What is in it
+
+**Everything of the original**
+- The Championship with its 14 events, Mini Championship, Arcade, time trial and Ass Battle
+- All tracks, drivers, weapons and unlocks, with the music, voices and scenes
+- The menus in English, French, German and Spanish; the voices are English
+- With the PC game's disc as well: the PC version of five tracks
+
+**New**
+- **Online races** for 2 to 4 people, PS Vita and Windows together: open races in a list, private ones by a code. If you lose the connection, you can come back into the race.
+- **Races nearby,** in your own network and without a server
+- **Split screen** for 2 to 4 people with controllers, on Windows and PlayStation TV
+- Eight cars in a race instead of six, faster speed classes, mirrored tracks, three levels of difficulty, your own sets of rules, track series and replays. `RULES: ORIGINAL` plays it as it was.
+- Several control schemes, or your own buttons, and the rear touch pad if you like
+
+**On Windows**
+- Up to 4K, full screen, wide screens and high frame rates
+- Anti-aliasing, and textures that stay sharp in the distance
+- Xbox, PlayStation and Switch controllers, or the keyboard
+
+## What you need
+
+| | |
+|---|---|
+| **The game** | *South Park Rally* for the Dreamcast, **American version (T-8116N)**, as a disc image of your own: a `.gdi` or `.cue` file with its track files in the same folder. Other versions do not work. |
+| **If you have it** | The PC game as an `.iso`, for the PC version of five tracks |
+| **A PC** | Windows 10 or 11 (64 bit), and about 1.5 GB of free space |
+| **For the Vita** | A PS Vita that runs homebrew, with [VitaShell](https://github.com/TheOfficialFloW/VitaShell), about 400 MB of free space, and `libshacccg.suprx` (below) |
+
+Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should work, but nobody has tried them yet. The same goes for the PlayStation TV and its split screen for up to four players.
+
+## Downloads
+
+| File | What it is |
+|---|---|
+| `…-setup-….zip` | **Start with this one.** Makes the game's files from your disc, and is all you need for Windows |
+| `….vpk` | The app for the PS Vita |
+| `…-server-….zip` | Only if you want to run a server at home |
+| `SHA256SUMS` | Checksums of the three |
+
+"Source code (zip)" and "(tar.gz)" are added by GitHub itself. They hold only this page.
+
+## Setup
+
+### 1. Make the game's files on your PC
+
+1. Download the setup ZIP and unpack all of it.
+2. For the Vita: put the `.vpk` into the same folder. The app then gets its icon and pictures from your disc.
+3. Double-click **Start setup.bat**. Windows may warn of an unknown publisher, because the programs are not signed: choose **More info** and **Run anyway**.
+4. Type **1** for this PC, **2** for the Vita or **3** for both.
+5. Choose your Dreamcast game. Then choose the PC game, or Cancel if you have none.
+6. Wait some minutes. The finished folder opens by itself.
+
+### 2a. Play on Windows
+
+Open the folder **Game for this PC** and double-click **Play South Park Rally Bigger Longer Faster**. You can move that folder wherever you like, as long as everything in it stays together.
+
+### 2b. Play on the Vita
+
+1. **`libshacccg.suprx`:** if other 3D homebrew already runs on your Vita, you have it. If not, install [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D) with VitaShell, start it once and let it finish. The file must be at `ur0:data/libshacccg.suprx`.
+2. In VitaShell, press SELECT to connect by USB.
+3. Copy the folder `sprally` into the folder `data` of the memory card. `ux0:data/sprally/files.txt` must be there afterwards.
+4. Copy `sprally.vpk` from the finished folder to the Vita, or the `.vpk` that you downloaded if there is none. Disconnect, and install it with VitaShell.
+
+### Updates
+
+**Windows:** download the new setup, start it and type **1**. If the files from your disc still fit, it replaces only the program, in a moment. If not, it tells you which folder to delete, and makes everything again from your disc. If you have moved the folder **Game for this PC**, first put it back into **South Park Rally Bigger Longer Faster** in your user folder.
+
+**PS Vita:** install the new `.vpk` over the old one. To keep the icon and pictures from your disc, or if the release notes say that the game's files are new, do this instead:
+
+1. Delete `sprally` and `sprally.vpk` from the finished folder on your PC.
+2. Put the new `.vpk` beside the setup and run it again with **2**.
+3. Copy both to the Vita as before.
+
+Your saved games and settings stay. For online races, everybody needs the same version.
+
+## Controls
+
+These are the first settings. The buttons of the Vita and of a controller can be changed under **OPTIONS → CONTROLS**.
+
+| | PS Vita | Controller on Windows | Keyboard |
+|---|---|---|---|
+| Steer | Left stick or arrows | Left stick or arrows | Arrow left, right |
+| Accelerate | ✕ | A / ✕ | Arrow up |
+| Brake, reverse | □ | X / □ | Arrow down |
+| Handbrake | R | RT / R2, or RB / R1 | Space |
+| Use weapon | L | LT / L2 | E |
+| Next weapon | △ | Y / △ | Q |
+| Throw what you carry | ○ | B / ○ | F |
+| Look around, behind | Right stick | Right stick; LB / L1 | C |
+| Back on the road | Hold SELECT | Hold Back | Hold Backspace |
+| Pause | START | Start | Escape |
+
+On Windows, **F11** or **Alt+Enter** switches full screen, and **F12** saves a screenshot. Picture size, anti-aliasing and frame rate are under **OPTIONS → DISPLAY**.
+
+## Playing with others
+
+**PLAY WITH OTHERS → ONLINE** finds open races, opens one of your own, or joins a friend's by its code. You need no account.
+
+Races go through a server, so **other players never see your internet address**. What the server sees and keeps is in [PRIVACY.md](PRIVACY.md).
+
+**Your own server:** the server ZIP makes any Windows PC one for you and your friends. For people outside your home, your router has to let UDP port 27614 through to that PC. Everybody who uses it learns the address of your home's line, so give its code only to people you know.
+
+## If something goes wrong
+
+- **The setup refuses the disc.** Only the American Dreamcast version works, as `.gdi` or `.cue`. Unpack ZIP files first, and keep all track files beside it. The window says what it did not like.
+- **The setup stopped.** Start it again and choose the same files. It goes on where it was.
+- **The app says that the shader compiler is missing.** That is `libshacccg.suprx`, see above.
+- **The app says that files are missing.** The folder has to be `ux0:data/sprally`, not `ux0:data/sprally/sprally`.
+- **You cannot join a friend's race.** Both of you need the same version of the game, and files made from the same discs.
+
+Anything else: **[open an issue](https://github.com/CydVilla/South-Park-Rally-Bigger-Longer-Faster/issues)**. Please do not ask for game files or post links to them there.
+
+## Credits
+
+- **The original game:** Tantalus Interactive (developer) and Acclaim (publisher)
+- **[VitaSDK](https://vitasdk.org/)**, which the Vita app is built with
+- **[SDL](https://www.libsdl.org/)**, for the Windows version
+- **[Monocypher](https://monocypher.org/)**, for the encryption of online races
+- **TheFloW, Rinnegatamante** and everybody else who made homebrew on the PS Vita possible
+
+This is an unofficial fan project. It is not made, supported or approved by the owners of *South Park* or of the original game.

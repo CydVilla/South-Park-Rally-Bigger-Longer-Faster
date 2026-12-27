@@ -1,0 +1,46 @@
+name: Something does not work
+description: The setup, the game or online play
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please look at [If something goes wrong](https://github.com/CydVilla/South-Park-Rally-Bigger-Longer-Faster#if-something-goes-wrong) first.
+        Issues are public: no internet addresses, no codes of private races, no game files or links to them.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - PS Vita
+        - PlayStation TV
+        - Windows
+        - The setup on Windows
+        - The server at home
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of the game
+      description: It is in the name of the file that you downloaded.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: If there is a message, copy it word by word or add a picture.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen, too?
+      description: The mode, track and driver, and what you did before it.
+  - type: input
+    id: machine
+    attributes:
+      label: Your machine
+      description: "Vita: model and firmware. PC: Windows version, graphics card, controller."
+      placeholder: PCH-2000, 3.65 Enso
