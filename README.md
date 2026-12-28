@@ -30,6 +30,7 @@ All pictures are from a real PS Vita.
 - **Online races** for 2 to 4 people, PS Vita and Windows together: open races in a list, private ones by a code. If you lose the connection, you can come back into the race.
 - **Your own name** for races with friends. Open races show a character's name instead.
 - **Races nearby,** in your own network and without a server
+- **Vita to Vita,** without a router: 2 to 4 consoles close together, PlayStation TV too
 - **Split screen** for 2 to 4 people with controllers, on Windows and PlayStation TV
 - Eight cars in a race instead of six, faster speed classes, mirrored tracks, three levels of difficulty, your own sets of rules, track series and replays. `RULES: ORIGINAL` plays it as it was.
 - Several control schemes, or your own buttons, and the rear touch pad if you like
@@ -49,7 +50,7 @@ All pictures are from a real PS Vita.
 | **A PC** | Windows 10 or 11 (64 bit), and about 1.5 GB of free space |
 | **For the Vita** | A PS Vita that runs homebrew, with [VitaShell](https://github.com/TheOfficialFloW/VitaShell) and about 400 MB of free space |
 
-Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should work, but nobody has tried them yet. The same goes for the PlayStation TV and its split screen for up to four players.
+Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should work, but nobody has tried them yet. The same goes for the PlayStation TV with its split screen for up to four players, and for races from Vita to Vita between two consoles.
 
 ## Downloads
 
@@ -120,6 +121,8 @@ On Windows, **F11** or **Alt+Enter** switches full screen, and **F12** saves a s
 **PLAY WITH OTHERS → ONLINE** finds open races, opens one of your own, or joins a friend's by its code. You need no account.
 
 Races go through a server, so **other players never see your internet address**. What the server sees and keeps is in [PRIVACY.md](PRIVACY.md).
+
+**Vita to Vita** needs no Wi-Fi: choose it under **PLAY WITH OTHERS** on both consoles. The Vita asks first, because it leaves your Wi-Fi for it, and comes back by itself when you are done.
 
 **Your own server:** the server ZIP makes any Windows PC one for you and your friends. For people outside your home, your router has to let UDP port 27614 through to that PC. Everybody who uses it learns the address of your home's line, so give its code only to people you know.
 

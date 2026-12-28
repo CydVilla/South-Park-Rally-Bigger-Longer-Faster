@@ -32,6 +32,8 @@ The machine is rented. **The company that it stands at** can see, like every com
 
 Races NEARBY are different: there the consoles and computers speak to each other directly within your own network, without a server, and so know each other's addresses in it. These races are not encrypted.
 
+VITA TO VITA is the same without a router: the consoles speak to each other directly by radio, and nothing goes over the internet. Every PS Vita or PlayStation TV near you that is in the game's VITA TO VITA at that time can see that you host a room or look for one, the name of whoever opens a room, the typed one if there is one, and your console's address in that small network, which the console makes for it. Your race goes to those in the room. The game shows no address to anybody and writes none into its log.
+
 ## Servers of other people
 
 Anybody can run a server, and you can add one by its code. Whoever runs it sees all that is listed above. They can also change their server so that it keeps or shows any of it, or disturbs a race, and nobody can check that from outside. So add only servers of people whom you trust. MY SERVERS takes one out again.
