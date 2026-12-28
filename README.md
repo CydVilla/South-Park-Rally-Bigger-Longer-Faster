@@ -140,4 +140,8 @@ Anything else: **[open an issue](https://github.com/CydVilla/South-Park-Rally-Bi
 - **[Monocypher](https://monocypher.org/)**, for the encryption of online races
 - **TheFloW, Rinnegatamante** and everybody else who made homebrew on the PS Vita possible
 
+## Terms
+
+Free to download and play. Please do not sell it, publish changed versions of it or upload it elsewhere without asking: link to this page instead. The whole text is in [TERMS.txt](TERMS.txt). The licences of the libraries are in each download.
+
 This is an unofficial fan project. It is not made, supported or approved by the owners of *South Park* or of the original game.
