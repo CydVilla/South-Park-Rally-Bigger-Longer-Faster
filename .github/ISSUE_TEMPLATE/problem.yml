@@ -23,7 +23,7 @@ body:
     attributes:
       label: Version of the game
       description: It is in the name of the file that you downloaded.
-      placeholder: 1.0.0
+      placeholder: 1.1.0
     validations:
       required: true
   - type: textarea

@@ -103,7 +103,7 @@ This is for you if you would rather let the PC do the work, or if you want the i
 
 **To add the PC game later on the Vita,** copy both images into `ux0:data/sprally/disc` and start the game. It asks before it makes its files again. **On a PC,** do the same as for an update of the game's files: delete them, and run the setup with both discs.
 
-Your saved games and settings stay. For online races, everybody needs the same version.
+Your saved games and settings stay. For online races, everybody needs the same version, or two that go together: 1.0.0 and 1.1.0 do.
 
 ## Controls
 
@@ -139,7 +139,7 @@ Races go through a server, so **other players never see your internet address**.
 - **The setup or the game refuses the disc.** Only the American Dreamcast version works, as `.gdi` or `.cue`. Unpack ZIP files first, and keep all track files beside it. The window says what it did not like.
 - **The setup stopped.** Start it again and choose the same files. It goes on where it was.
 - **The app says that files are missing.** The folder has to be `ux0:data/sprally`, not `ux0:data/sprally/sprally`.
-- **You cannot join a friend's race.** Both of you need the same version of the game. Only a race on one of the PC game's tracks needs that disc on both sides; everything else works with or without it.
+- **You cannot join a friend's race.** Both of you need the same version of the game, or two that [go together](#updates). Only a race on one of the PC game's tracks needs that disc on both sides; everything else works with or without it.
 
 Anything else: **[open an issue](https://github.com/CydVilla/South-Park-Rally-Bigger-Longer-Faster/issues)**. Please do not ask for game files or post links to them there.
 
