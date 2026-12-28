@@ -5,7 +5,7 @@
 <p align="center"><img src="screenshots/title.png" width="720" alt="The title picture"></p>
 
 > [!IMPORTANT]
-> **There are no game files here.** You need your own copy of the game: *South Park Rally* for the Dreamcast, American version. The setup makes everything from it, on your own PC. Nothing is uploaded.
+> **There are no game files here.** You need your own copy of the game: *South Park Rally* for the Dreamcast, American version. Everything is made from it, on your own Vita or PC. Nothing is uploaded.
 >
 > This repository holds the downloads, this guide and the issues page.
 
@@ -47,8 +47,8 @@ All pictures are from a real PS Vita.
 |---|---|
 | **The game** | *South Park Rally* for the Dreamcast, **American version (T-8116N)**, as a disc image of your own: a `.gdi` or `.cue` file with its track files in the same folder. Other versions do not work. |
 | **If you have it** | The PC game as an `.iso`, for five more tracks and three drivers' voices |
-| **A PC** | Windows 10 or 11 (64 bit), and about 1.5 GB of free space |
-| **For the Vita** | A PS Vita that runs homebrew, with [VitaShell](https://github.com/TheOfficialFloW/VitaShell) and about 400 MB of free space |
+| **For the Vita** | A PS Vita that runs homebrew, with [VitaShell](https://github.com/TheOfficialFloW/VitaShell). About 750 MB of free space for the setup on the Vita itself, of which 310 MB stay in use; or about 400 MB if you use a PC |
+| **For Windows** | Windows 10 or 11 (64 bit), and about 1.5 GB of free space |
 
 Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should work, but nobody has tried them yet. The same goes for the PlayStation TV with its split screen for up to four players, and for races from Vita to Vita between two consoles.
 
@@ -56,8 +56,8 @@ Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should w
 
 | File | What it is |
 |---|---|
-| `…-setup-….zip` | **Start with this one.** Makes the game's files from your disc, and is all you need for Windows |
-| `….vpk` | The app for the PS Vita on its own. The setup has it too |
+| `….vpk` | **For the PS Vita.** The app, which makes the game's files from your disc image itself |
+| `…-setup-….zip` | **For Windows.** Makes the game's files from your disc. It can make those for the Vita too |
 | `…-server-….zip` | Only if you want to run a server at home |
 | `SHA256SUMS` | Checksums of the three |
 
@@ -65,23 +65,30 @@ Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should w
 
 ## Setup
 
-### 1. Make the game's files on your PC
+### On the PS Vita
+
+1. Install the `.vpk` with VitaShell.
+2. Make an image of your own disc on a PC, a `.gdi` or `.cue` with its track files. Copy all of them, unpacked, into the folder `ux0:data/sprally/disc`. Only this one image may be in there. To save time and 800 MB, you can leave out the files of tracks 1, 2 and 3.
+3. Start the game. It makes its files and shows how far it is. You can leave at any time: the next start goes on from there.
+4. At the end it asks whether to delete the image, which is not needed any more. It stays unless you say so.
+
+### On Windows
 
 1. Download the setup ZIP and unpack all of it.
 2. Double-click **Start setup.bat**. Windows may warn of an unknown publisher, because the programs are not signed: choose **More info** and **Run anyway**.
-3. Type **1** for this PC, **2** for the Vita or **3** for both.
+3. Type **1** for this PC.
 4. Choose your Dreamcast game. Then choose the PC game, or Cancel if you have none.
 5. Wait some minutes. The finished folder opens by itself.
+6. Open the folder **Game for this PC** and double-click **Play South Park Rally Bigger Longer Faster**. You can move that folder wherever you like, as long as everything in it stays together.
 
-### 2a. Play on Windows
+### Files for the Vita, made on a PC
 
-Open the folder **Game for this PC** and double-click **Play South Park Rally Bigger Longer Faster**. You can move that folder wherever you like, as long as everything in it stays together.
+This is for you if you also have the PC game, which adds five tracks and three drivers' voices, or if you want the icon and pictures of your disc on the Vita.
 
-### 2b. Play on the Vita
-
-1. In VitaShell, press SELECT to connect by USB.
-2. Copy the folder `sprally` into the folder `data` of the memory card. `ux0:data/sprally/files.txt` must be there afterwards.
-3. Copy `sprally.vpk` from the finished folder to the Vita. Disconnect, and install it with VitaShell.
+1. Start the setup as above and type **2** for the Vita, or **3** for both.
+2. In VitaShell, press SELECT to connect by USB.
+3. Copy the folder `sprally` into the folder `data` of the memory card. `ux0:data/sprally/files.txt` must be there afterwards.
+4. Copy `sprally.vpk` from the finished folder to the Vita. Disconnect, and install it with VitaShell.
 
 ### Updates
 
@@ -128,7 +135,7 @@ Races go through a server, so **other players never see your internet address**.
 
 ## If something goes wrong
 
-- **The setup refuses the disc.** Only the American Dreamcast version works, as `.gdi` or `.cue`. Unpack ZIP files first, and keep all track files beside it. The window says what it did not like.
+- **The setup or the game refuses the disc.** Only the American Dreamcast version works, as `.gdi` or `.cue`. Unpack ZIP files first, and keep all track files beside it. The window says what it did not like.
 - **The setup stopped.** Start it again and choose the same files. It goes on where it was.
 - **The app says that files are missing.** The folder has to be `ux0:data/sprally`, not `ux0:data/sprally/sprally`.
 - **You cannot join a friend's race.** Both of you need the same version of the game, and files made from the same discs.
