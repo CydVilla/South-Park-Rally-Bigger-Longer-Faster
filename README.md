@@ -22,28 +22,29 @@ All pictures are from a real PS Vita.
 
 **Everything of the original**
 - The Championship with its 14 events, Mini Championship, Arcade, time trial and Ass Battle
-- All tracks, drivers, weapons and unlocks, with the music, voices and scenes
+- All tracks, drivers, pick ups and unlocks, with the music, voices and scenes
 - The menus in English, French, German and Spanish; the voices are English
-- With the PC game's disc as well: the PC version of five tracks
+- With the PC game's disc as well: the PC version of five tracks, and the voices of Mrs. Crabtree, Chicken Lover and the Tractor that only the PC game has
 
 **New**
 - **Online races** for 2 to 4 people, PS Vita and Windows together: open races in a list, private ones by a code. If you lose the connection, you can come back into the race.
+- **Your own name** for races with friends. Open races show a character's name instead.
 - **Races nearby,** in your own network and without a server
 - **Split screen** for 2 to 4 people with controllers, on Windows and PlayStation TV
 - Eight cars in a race instead of six, faster speed classes, mirrored tracks, three levels of difficulty, your own sets of rules, track series and replays. `RULES: ORIGINAL` plays it as it was.
 - Several control schemes, or your own buttons, and the rear touch pad if you like
 
 **On Windows**
-- Up to 4K, full screen, wide screens and high frame rates
+- Up to 4K, full screen, wide screens, and frame rates as high as your monitor's
 - Anti-aliasing, and textures that stay sharp in the distance
-- Xbox, PlayStation and Switch controllers, or the keyboard
+- Xbox, PlayStation and Switch controllers, or the keyboard with keys of your choice
 
 ## What you need
 
 | | |
 |---|---|
 | **The game** | *South Park Rally* for the Dreamcast, **American version (T-8116N)**, as a disc image of your own: a `.gdi` or `.cue` file with its track files in the same folder. Other versions do not work. |
-| **If you have it** | The PC game as an `.iso`, for the PC version of five tracks |
+| **If you have it** | The PC game as an `.iso`, for five more tracks and three drivers' voices |
 | **A PC** | Windows 10 or 11 (64 bit), and about 1.5 GB of free space |
 | **For the Vita** | A PS Vita that runs homebrew, with [VitaShell](https://github.com/TheOfficialFloW/VitaShell), about 400 MB of free space, and `libshacccg.suprx` (below) |
 
@@ -92,11 +93,13 @@ Open the folder **Game for this PC** and double-click **Play South Park Rally Bi
 2. Put the new `.vpk` beside the setup and run it again with **2**.
 3. Copy both to the Vita as before.
 
+**To add the PC game later,** do the same as for an update of the game's files: delete them, and run the setup with both discs.
+
 Your saved games and settings stay. For online races, everybody needs the same version.
 
 ## Controls
 
-These are the first settings. The buttons of the Vita and of a controller can be changed under **OPTIONS → CONTROLS**.
+These are the first settings. The buttons of the Vita and of a controller can be changed under **OPTIONS → CONTROLS**, the keys under **OPTIONS → KEYBOARD**.
 
 | | PS Vita | Controller on Windows | Keyboard |
 |---|---|---|---|
@@ -104,14 +107,14 @@ These are the first settings. The buttons of the Vita and of a controller can be
 | Accelerate | ✕ | A / ✕ | Arrow up |
 | Brake, reverse | □ | X / □ | Arrow down |
 | Handbrake | R | RT / R2, or RB / R1 | Space |
-| Use weapon | L | LT / L2 | E |
-| Next weapon | △ | Y / △ | Q |
+| Use pick up | L | LT / L2 | E |
+| Next pick up | △ | Y / △ | Q |
 | Throw what you carry | ○ | B / ○ | F |
 | Look around, behind | Right stick | Right stick; LB / L1 | C |
-| Back on the road | Hold SELECT | Hold Back | Hold Backspace |
+| Reset the car | Hold SELECT | Hold Back | Hold Backspace |
 | Pause | START | Start | Escape |
 
-On Windows, **F11** or **Alt+Enter** switches full screen, and **F12** saves a screenshot. Picture size, anti-aliasing and frame rate are under **OPTIONS → DISPLAY**.
+On Windows, **F11** or **Alt+Enter** switches full screen, and **F12** saves a screenshot. Resolution, anti-aliasing and frame rate are under **OPTIONS → VIDEO**.
 
 ## Playing with others
 
