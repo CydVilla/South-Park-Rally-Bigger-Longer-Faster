@@ -33,6 +33,7 @@ All pictures are from a real PS Vita.
 - **Split screen** for 2 to 4 people with controllers, on Windows and PlayStation TV
 - Eight cars in a race instead of six, faster speed classes, mirrored tracks, three levels of difficulty, your own sets of rules, track series and replays. `RULES: ORIGINAL` plays it as it was.
 - Several control schemes, or your own buttons, and the rear touch pad if you like
+- **On the Vita:** tap the menus, write names and codes with its own keyboard, and steer by tilting if you like
 
 **On Windows**
 - Up to 4K, full screen, wide screens, and frame rates as high as your monitor's
@@ -46,7 +47,7 @@ All pictures are from a real PS Vita.
 | **The game** | *South Park Rally* for the Dreamcast, **American version (T-8116N)**, as a disc image of your own: a `.gdi` or `.cue` file with its track files in the same folder. Other versions do not work. |
 | **If you have it** | The PC game as an `.iso`, for five more tracks and three drivers' voices |
 | **A PC** | Windows 10 or 11 (64 bit), and about 1.5 GB of free space |
-| **For the Vita** | A PS Vita that runs homebrew, with [VitaShell](https://github.com/TheOfficialFloW/VitaShell), about 400 MB of free space, and `libshacccg.suprx` (below) |
+| **For the Vita** | A PS Vita that runs homebrew, with [VitaShell](https://github.com/TheOfficialFloW/VitaShell) and about 400 MB of free space |
 
 Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should work, but nobody has tried them yet. The same goes for the PlayStation TV and its split screen for up to four players.
 
@@ -55,7 +56,7 @@ Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should w
 | File | What it is |
 |---|---|
 | `…-setup-….zip` | **Start with this one.** Makes the game's files from your disc, and is all you need for Windows |
-| `….vpk` | The app for the PS Vita |
+| `….vpk` | The app for the PS Vita on its own. The setup has it too |
 | `…-server-….zip` | Only if you want to run a server at home |
 | `SHA256SUMS` | Checksums of the three |
 
@@ -66,11 +67,10 @@ Tested on a PS Vita Slim with firmware 3.65. Other models and firmwares should w
 ### 1. Make the game's files on your PC
 
 1. Download the setup ZIP and unpack all of it.
-2. For the Vita: put the `.vpk` into the same folder. The app then gets its icon and pictures from your disc.
-3. Double-click **Start setup.bat**. Windows may warn of an unknown publisher, because the programs are not signed: choose **More info** and **Run anyway**.
-4. Type **1** for this PC, **2** for the Vita or **3** for both.
-5. Choose your Dreamcast game. Then choose the PC game, or Cancel if you have none.
-6. Wait some minutes. The finished folder opens by itself.
+2. Double-click **Start setup.bat**. Windows may warn of an unknown publisher, because the programs are not signed: choose **More info** and **Run anyway**.
+3. Type **1** for this PC, **2** for the Vita or **3** for both.
+4. Choose your Dreamcast game. Then choose the PC game, or Cancel if you have none.
+5. Wait some minutes. The finished folder opens by itself.
 
 ### 2a. Play on Windows
 
@@ -78,10 +78,9 @@ Open the folder **Game for this PC** and double-click **Play South Park Rally Bi
 
 ### 2b. Play on the Vita
 
-1. **`libshacccg.suprx`:** if other 3D homebrew already runs on your Vita, you have it. If not, install [ShaRKBR33D](https://github.com/Rinnegatamante/ShaRKBR33D) with VitaShell, start it once and let it finish. The file must be at `ur0:data/libshacccg.suprx`.
-2. In VitaShell, press SELECT to connect by USB.
-3. Copy the folder `sprally` into the folder `data` of the memory card. `ux0:data/sprally/files.txt` must be there afterwards.
-4. Copy `sprally.vpk` from the finished folder to the Vita, or the `.vpk` that you downloaded if there is none. Disconnect, and install it with VitaShell.
+1. In VitaShell, press SELECT to connect by USB.
+2. Copy the folder `sprally` into the folder `data` of the memory card. `ux0:data/sprally/files.txt` must be there afterwards.
+3. Copy `sprally.vpk` from the finished folder to the Vita. Disconnect, and install it with VitaShell.
 
 ### Updates
 
@@ -90,7 +89,7 @@ Open the folder **Game for this PC** and double-click **Play South Park Rally Bi
 **PS Vita:** install the new `.vpk` over the old one. To keep the icon and pictures from your disc, or if the release notes say that the game's files are new, do this instead:
 
 1. Delete `sprally` and `sprally.vpk` from the finished folder on your PC.
-2. Put the new `.vpk` beside the setup and run it again with **2**.
+2. Download the new setup and run it with **2**.
 3. Copy both to the Vita as before.
 
 **To add the PC game later,** do the same as for an update of the game's files: delete them, and run the setup with both discs.
@@ -128,7 +127,6 @@ Races go through a server, so **other players never see your internet address**.
 
 - **The setup refuses the disc.** Only the American Dreamcast version works, as `.gdi` or `.cue`. Unpack ZIP files first, and keep all track files beside it. The window says what it did not like.
 - **The setup stopped.** Start it again and choose the same files. It goes on where it was.
-- **The app says that the shader compiler is missing.** That is `libshacccg.suprx`, see above.
 - **The app says that files are missing.** The folder has to be `ux0:data/sprally`, not `ux0:data/sprally/sprally`.
 - **You cannot join a friend's race.** Both of you need the same version of the game, and files made from the same discs.
 
