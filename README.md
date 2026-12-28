@@ -122,7 +122,7 @@ On Windows, **F11** or **Alt+Enter** switches full screen, and **F12** saves a s
 
 Races go through a server, so **other players never see your internet address**. What the server sees and keeps is in [PRIVACY.md](PRIVACY.md).
 
-**Vita to Vita** needs no Wi-Fi: choose it under **PLAY WITH OTHERS** on both consoles. The Vita asks first, because it leaves your Wi-Fi for it, and comes back by itself when you are done.
+**Vita to Vita** needs no router and no internet, only Wi-Fi switched on in the Vita's settings. Choose it under **PLAY WITH OTHERS** on both consoles, and answer **Yes** when the Vita asks whether it may leave your network. It comes back by itself when you are done.
 
 **Your own server:** the server ZIP makes any Windows PC one for you and your friends. For people outside your home, your router has to let UDP port 27614 through to that PC. Everybody who uses it learns the address of your home's line, so give its code only to people you know.
 
