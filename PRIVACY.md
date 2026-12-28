@@ -13,7 +13,7 @@ This is about races over the internet (ONLINE in the game). If you never open th
 
 The way between your game and the server is encrypted. The server itself can read what it passes on: it has to be trusted for that.
 
-## What our server keeps
+## What the game's server keeps
 
 - **While you are connected** all of this is in its memory only, and buttons are passed on at once and not kept. Your address can stay in that memory after you have gone, for it counts how often each address asks; at the latest it is gone when the server stops. The machine's packet filter does the same for about a minute. Only addresses that try to sign in to the machine itself, which no game does, are remembered there for two hours.
 - **On its disk** it writes one number: how many bytes it has sent in the month.
