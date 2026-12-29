@@ -151,7 +151,9 @@ Anything else: **[open an issue](https://github.com/CydVilla/South-Park-Rally-Bi
 
 ## Support
 
-The game is free and stays free. If you like my work on the port, you can [buy me a coffee](https://www.paypal.com/paypalme/villacv). Donations are voluntary and unlock nothing.
+The game is free and stays free. If you like my work on the port, you can support me on PayPal. Donations are voluntary and unlock nothing.
+
+[![Support me on PayPal](https://img.shields.io/badge/PayPal-Support%20Me-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/villacv)
 
 ## Credits
 
