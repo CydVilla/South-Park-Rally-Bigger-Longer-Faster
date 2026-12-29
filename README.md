@@ -32,13 +32,17 @@ All pictures are from a real PS Vita.
 - **Races nearby,** in your own network and without a server
 - **Vita to Vita,** without a router: 2 to 4 consoles close together, PlayStation TV too
 - **Split screen** for 2 to 4 people with controllers, on Windows and PlayStation TV
-- Eight cars in a race instead of six, faster speed classes, mirrored tracks, three levels of difficulty, your own sets of rules, track series and replays. `RULES: ORIGINAL` plays it as it was.
+- **Team races,** RED against BLUE
+- **Football,** two against two, by rules that lie unused in the PC version
+- **Ghosts and saved games as files:** race a friend's best time, or take your game from the Vita to the PC and back
+- **A phone as the memory card,** with its little screen, in your own Wi-Fi
+- Eight cars in a race instead of six, faster speed classes, mirrored tracks, three levels of difficulty, your own sets of rules, track series and replays. The first start asks for **ORIGINAL** or **MODERN**; `RULES: ORIGINAL` plays it as it was.
 - Several control schemes, or your own buttons, and the rear touch pad if you like
 - **On the Vita:** tap the menus, write names and codes with its own keyboard, and steer by tilting if you like
 
 **On Windows**
 - Up to 4K, full screen, wide screens, and frame rates as high as your monitor's
-- Anti-aliasing, and textures that stay sharp in the distance
+- Anti-aliasing, textures that stay sharp in the distance, and sharper textures if you like
 - Xbox, PlayStation and Switch controllers, or the keyboard with keys of your choice
 
 ## What you need
@@ -95,7 +99,9 @@ This is for you if you would rather let the PC do the work, or if you want the i
 
 **Windows:** download the new setup, start it and type **1**. If the files from your disc still fit, it replaces only the program, in a moment. If not, it tells you which folder to delete, and makes everything again from your disc. If you have moved the folder **Game for this PC**, first put it back into **South Park Rally Bigger Longer Faster** in your user folder.
 
-**PS Vita:** install the new `.vpk` over the old one. To keep the icon and pictures from your disc, or if the release notes say that the game's files are new, do this instead:
+**PS Vita:** install the new `.vpk` over the old one. If the game's files are from an earlier version, the game says so at its start. With your disc image in `ux0:data/sprally/disc` (and the PC game's, if you use it) it offers to make them again, which takes a few minutes.
+
+If a PC made your files, or to keep the icon and pictures from your disc, do this instead:
 
 1. Delete `sprally` and `sprally.vpk` from the finished folder on your PC.
 2. Download the new setup and run it with **2**.
@@ -103,7 +109,7 @@ This is for you if you would rather let the PC do the work, or if you want the i
 
 **To add the PC game later on the Vita,** copy both images into `ux0:data/sprally/disc` and start the game. It asks before it makes its files again. **On a PC,** do the same as for an update of the game's files: delete them, and run the setup with both discs.
 
-Your saved games and settings stay. For online races, everybody needs the same version, or two that go together: 1.0.0 and 1.1.0 do.
+Your saved games and settings stay. For online races, everybody needs the same version. 1.2.0 cannot race with 1.0.0 and 1.1.0, whose rules were a little different.
 
 ## Controls
 
@@ -139,9 +145,13 @@ Races go through a server, so **other players never see your internet address**.
 - **The setup or the game refuses the disc.** Only the American Dreamcast version works, as `.gdi` or `.cue`. Unpack ZIP files first, and keep all track files beside it. The window says what it did not like.
 - **The setup stopped.** Start it again and choose the same files. It goes on where it was.
 - **The app says that files are missing.** The folder has to be `ux0:data/sprally`, not `ux0:data/sprally/sprally`.
-- **You cannot join a friend's race.** Both of you need the same version of the game, or two that [go together](#updates). Only a race on one of the PC game's tracks needs that disc on both sides; everything else works with or without it.
+- **You cannot join a friend's race.** Both of you need the same version of the game, and files made by it: see [Updates](#updates). Only a race on one of the PC game's tracks needs that disc on both sides; everything else works with or without it.
 
 Anything else: **[open an issue](https://github.com/CydVilla/South-Park-Rally-Bigger-Longer-Faster/issues)**. Please do not ask for game files or post links to them there.
+
+## Support
+
+The game is free and stays free. If you like my work on the port, you can [buy me a coffee](https://www.paypal.com/paypalme/villacv). Donations are voluntary and unlock nothing.
 
 ## Credits
 

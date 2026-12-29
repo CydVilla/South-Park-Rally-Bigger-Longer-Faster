@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.2.0
+
+- Team races, RED against BLUE
+- Football, two against two, by rules that lie unused in the PC version
+- Ghosts for friends and saved games between Vita and PC, as files
+- A phone in the same Wi-Fi can show the memory card's screen
+- The first start asks for the original's rules or modern ones
+- Closer to the Dreamcast version, among other things in pick ups, collisions and characters
+- Sharper textures as an option on Windows
+- Four unused voice lines from the discs
+- The game files have to be made again; the Vita offers it at the start
+- Races online only with 1.2.0, not with 1.0.0 and 1.1.0
+
 ## 1.1.0
 
 - The PS Vita sets the game up by itself from your own disc image. A PC program is no longer needed for it

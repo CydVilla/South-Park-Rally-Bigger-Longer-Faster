@@ -21,6 +21,16 @@ The way between your game and the server is encrypted. The server itself can rea
 
 The machine is rented. **The company that it stands at** can see, like every company on the way, which addresses exchange data with the server, when and how much. What is in the encrypted packets cannot be read on the way. But the machine is the company's, so it has to be trusted as we are.
 
+## A phone as the memory card
+
+Off until you turn it on (OPTIONS, SCREEN, CARD ON PHONE). Then your PS Vita or computer has a small page for devices in your own network, and only who has its address with the eight letters can open it. It shows the memory card's picture and plays its beep, nothing else:
+no name, no saved game, and it takes no commands. This way is not encrypted. PHONE: OFF ends it and makes the address worthless.
+
+## Files that you give away yourself
+
+A ghost for a friend (OPTIONS, GHOSTS AND SAVES) is a file, and the game sends it nowhere. In it are your time, your way round the track, the driver and the rules, the day, and your player name, also one that you typed. An exported saved game has
+what you have won, your times with their initials, your ghosts and your races' settings. Neither has an address, a code, a key or anything about your machine.
+
 ## What other players see
 
 - In your race: your player name, driver, how good your line is and all that your car does.
